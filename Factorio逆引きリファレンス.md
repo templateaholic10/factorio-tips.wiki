@@ -65,7 +65,13 @@ TODO
 
 ## 貨物車両へのアイテムの積み下ろし時間のロスを削減したい ![](https://img.shields.io/badge/Factorio-0.16.51-yellow.svg)
 
-TODO
+チェストをバッファとして利用することで，バッファからアイテムを供給しながら列車を運行できる／短時間でアイテムを積み込める．
+
+![2018-08-09 2 23 56](https://user-images.githubusercontent.com/10131175/43853517-58518070-9b7b-11e8-91de-ce558ecd200a.png)
+
+バッファを利用しつつベルトの本数を増やす．
+
+![2018-08-09 2 32 36](https://user-images.githubusercontent.com/10131175/43853977-8d94c05c-9b7c-11e8-8e22-b2950177e5fe.png)
 
 # その他
 
@@ -93,7 +99,7 @@ Luaコンソールの表示切替キーを押す．
 [コンソールを起動](#コンソールを起動したい-)して以下のコマンドを実行する．
 
 ```
-/c game.player.force.reasearch_all_technologies()
+/c game.player.force.research_all_technologies()
 ```
 
 ## アイテムを無限に生成したい ![](https://img.shields.io/badge/Factorio-0.16.51-yellow.svg)

@@ -55,13 +55,13 @@ Luaコンソールの表示切替キーを押す．
 
 ## 全てのテクノロジーを研究済みにしたい ![](https://img.shields.io/badge/Factorio-0.16.51-yellow.svg)
 
-[コンソールを起動](#コンソールを起動したい)して以下のコマンドを実行する．
+[コンソールを起動](#コンソールを起動したい )して以下のコマンドを実行する．
 
 ```
 /c game.player.force.reasearch_all_technologies()
 ```
 
-## アイテムを無限に生成したい
+## アイテムを無限に生成したい ![](https://img.shields.io/badge/Factorio-0.16.51-yellow.svg)
 
 [コンソールを起動](#コンソールを起動したい)して以下のコマンドを実行する．
 

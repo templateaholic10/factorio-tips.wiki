@@ -10,25 +10,47 @@
 
 # クラフト
 
-## 電子基板を作りたい
+## 電子基板を作りたい ![](https://img.shields.io/badge/Factorio-0.16.51-yellow.svg)
 
 TODO
 
-## 発展基板を作りたい
+## 発展基板を作りたい ![](https://img.shields.io/badge/Factorio-0.16.51-yellow.svg)
 
 TODO
 
-## 制御基板を作りたい
+## 制御基板を作りたい ![](https://img.shields.io/badge/Factorio-0.16.51-yellow.svg)
 
 TODO
 
 # 鉄道ネットワーク
 
-## 貨物車両にアイテムを速く積み下ろしたい
+## 貨物車両にアイテムを積み下ろしたい ![](https://img.shields.io/badge/Factorio-0.16.51-yellow.svg)
 
-TODO
+基本形．
 
-## 貨物車両へのアイテムの積み下ろし時間のロスを削減したい
+![2018-08-09 1 19 31](https://user-images.githubusercontent.com/10131175/43850244-5fe980f2-9b72-11e8-9748-6dd8ee7c186b.png)
+
+## 貨物車両にアイテムを速く積み下ろしたい ![](https://img.shields.io/badge/Factorio-0.16.51-yellow.svg)
+
+ベルトの両側を利用する．
+
+![2018-08-09 1 10 11](https://user-images.githubusercontent.com/10131175/43850246-62b6c380-9b72-11e8-94fc-ea90fadb78a3.png)
+
+貨物車両の両側から積み降ろす．
+
+![2018-08-09 1 25 15](https://user-images.githubusercontent.com/10131175/43850524-24b6fc98-9b73-11e8-8b52-2e06f2b685cd.png)
+
+両側から積み下ろして線路の下を通す．
+
+![2018-08-09 1 38 48](https://user-images.githubusercontent.com/10131175/43851223-075e2e30-9b75-11e8-85a2-5126ba7ae5b6.png)
+
+ベルトの本数を増やす．
+
+![2018-08-09 1 47 52](https://user-images.githubusercontent.com/10131175/43851683-4e3ff5f8-9b76-11e8-8c24-4483a5eee77f.png)
+
+高速ベルトを利用する．
+
+## 貨物車両へのアイテムの積み下ろし時間のロスを削減したい ![](https://img.shields.io/badge/Factorio-0.16.51-yellow.svg)
 
 TODO
 
@@ -67,4 +89,12 @@ Luaコンソールの表示切替キーを押す．
 
 ```
 /c game.player.cheat_mode=true
+```
+
+## ズームイン／ズームアウトがしたい ![](https://img.shields.io/badge/Factorio-0.16.51-yellow.svg)
+
+スクロールのほか，[コンソールを起動](#コンソールを起動したい-)して以下のコマンドを実行してもズームができる．
+
+```
+/c game.player.zoom=1
 ```

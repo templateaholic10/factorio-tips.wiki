@@ -19,7 +19,7 @@
 
 ## 電子基板を作りたい ![](https://img.shields.io/badge/Factorio-0.16.51-yellow.svg)
 
-TODO
+TODO!!!!!!!!
 
 ## 発展基板を作りたい ![](https://img.shields.io/badge/Factorio-0.16.51-yellow.svg)
 

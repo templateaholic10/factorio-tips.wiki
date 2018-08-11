@@ -33,6 +33,16 @@ TODO
 
 ## 鉄道のいろは ![](https://img.shields.io/badge/Factorio-0.16.51-yellow.svg)
 
+### 手動モード
+
+WASDで移動
+駅・信号を無視して移動できる
+
+### 自動モード
+
+機関車は前進しかできない
+駅・信号は鉄道の進行方向に対して右側に配置することで機能する
+
 ## 貨物車両にアイテムを積み下ろしたい ![](https://img.shields.io/badge/Factorio-0.16.51-yellow.svg)
 
 基本形．

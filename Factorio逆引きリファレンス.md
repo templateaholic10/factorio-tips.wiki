@@ -43,6 +43,18 @@ WASDで移動<br>
 機関車は前進しかできない<br>
 駅・信号は鉄道の進行方向に対して右側に配置することで機能する
 
+## 自動モードと駅の基本
+
+線路に機関車と駅を設置<br>
+![default](https://user-images.githubusercontent.com/42291386/43992599-bed3ed32-9dbb-11e8-8426-dacf30fa542c.png)
+
+駅ないし機関車をクリックしてA駅を目的地に設定<br>
+![default](https://user-images.githubusercontent.com/42291386/43992648-6b97f342-9dbc-11e8-860f-7476cb04aedd.png)
+
+→ボタンを押すことで自動的にA駅に向かう<br>
+![default](https://user-images.githubusercontent.com/42291386/43992670-a1b96938-9dbc-11e8-9fc2-0c586b53464d.png)
+
+
 ## 貨物車両にアイテムを積み下ろしたい ![](https://img.shields.io/badge/Factorio-0.16.51-yellow.svg)
 
 基本形．

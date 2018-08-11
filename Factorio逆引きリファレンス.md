@@ -31,6 +31,8 @@ TODO
 
 # 鉄道ネットワーク
 
+## 鉄道のいろは ![](https://img.shields.io/badge/Factorio-0.16.51-yellow.svg)
+
 ## 貨物車両にアイテムを積み下ろしたい ![](https://img.shields.io/badge/Factorio-0.16.51-yellow.svg)
 
 基本形．

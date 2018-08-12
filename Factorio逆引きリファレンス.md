@@ -87,7 +87,7 @@ WASDで移動
 
 ![2018-08-09 1 38 48](https://user-images.githubusercontent.com/10131175/43851223-075e2e30-9b75-11e8-85a2-5126ba7ae5b6.png)
 
-両側から積み込んで線路の下を通す．
+積み込み版．
 
 ![2018-08-12 21 52 36](https://user-images.githubusercontent.com/10131175/44002203-2a7af8be-9e7a-11e8-9b46-eb3f7d470152.png)
 
@@ -104,6 +104,10 @@ WASDで移動
 バッファを利用しつつベルトの本数を増やす．
 
 ![2018-08-09 2 32 36](https://user-images.githubusercontent.com/10131175/43853977-8d94c05c-9b7c-11e8-8e22-b2950177e5fe.png)
+
+積み込み版．
+
+![2018-08-12 22 22 28](https://user-images.githubusercontent.com/10131175/44002485-5141666e-9e7e-11e8-960a-197e99ea979a.png)
 
 # その他
 

@@ -138,6 +138,14 @@ Luaコンソールの表示切替キーを押す．
 /c game.player.cheat_mode=true
 ```
 
+## アイテムをまとめて生成したい ![](https://img.shields.io/badge/Factorio-0.16.51-yellow.svg)
+
+[コンソールを起動](#コンソールを起動したい-)して以下のコマンドを実行する．
+
+```
+/c game.player.insert{name="iron-plate", count=100}
+```
+
 ## ズームイン／ズームアウトがしたい ![](https://img.shields.io/badge/Factorio-0.16.51-yellow.svg)
 
 スクロールのほか，[コンソールを起動](#コンソールを起動したい-)して以下のコマンドを実行してもズームができる．

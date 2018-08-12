@@ -33,6 +33,31 @@ TODO
 
 TODO
 
+# 電力ネットワーク
+
+## 原子力発電がしたい ![](https://img.shields.io/badge/Factorio-0.16.51-yellow.svg)
+
+原子力発電施設の構成は
+
+【原子炉】→【ヒートパイプ】→【熱交換器】→【パイプ】→【蒸気タービン】
+
+となる．
+発電の流れは以下の通り：
+
+1. 原子炉で燃料棒を消費して熱を発生
+2. ヒートパイプで伝搬
+3. 熱交換器で水を熱して蒸気を発生
+4. パイプで運搬
+5. 蒸気タービンで電力を発生
+
+原子炉からは使用済み燃料棒を取り出す必要がある．
+
+## 効率的に
+
+![2018-08-12 23 33 56](https://user-images.githubusercontent.com/10131175/44003114-863f022c-9e88-11e8-80dc-d3463ebb831a.png)
+![2018-08-12 23 34 35](https://user-images.githubusercontent.com/10131175/44003115-866d53ca-9e88-11e8-9ec7-5379086f4b9c.png)
+![2018-08-12 23 35 38](https://user-images.githubusercontent.com/10131175/44003116-8696a7e8-9e88-11e8-9f15-3c544cecdd8a.png)
+
 # 鉄道ネットワーク
 
 ## 鉄道のいろは ![](https://img.shields.io/badge/Factorio-0.16.51-yellow.svg)

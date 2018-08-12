@@ -148,7 +148,16 @@ Luaコンソールの表示切替キーを押す．
 ```
 
 `name`にはアイテムの内部名称を指定する．
-内部名称は[Official Factorio Wiki](https://wiki.factorio.com/)の個別アイテムページ右ペインで確認できる．
+代表的な内部名称を以下に示す．
+
+| 通称 | 内部名称 |
+|----|----|
+| 鉄板 | iron-plate |
+| 銅板 | copper-plate |
+| 搬送ベルト | transport-belt |
+| インサータ | inserter |
+
+全ての内部名称は[Official Factorio Wiki](https://wiki.factorio.com/)の個別アイテムページ右ペインで確認できる．
 
 ## ズームイン／ズームアウトがしたい ![](https://img.shields.io/badge/Factorio-0.16.51-yellow.svg)
 

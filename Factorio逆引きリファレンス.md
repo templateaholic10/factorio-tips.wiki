@@ -140,11 +140,15 @@ Luaコンソールの表示切替キーを押す．
 
 ## アイテムをまとめて生成したい ![](https://img.shields.io/badge/Factorio-0.16.51-yellow.svg)
 
-[コンソールを起動](#コンソールを起動したい-)して以下のコマンドを実行する．
+[コンソールを起動](#コンソールを起動したい-)してコマンドを実行する．
+以下は鉄板を100個生成する例．
 
 ```
 /c game.player.insert{name="iron-plate", count=100}
 ```
+
+`name`にはアイテムの内部名称を指定する．
+内部名称は[Official Factorio Wiki](https://wiki.factorio.com/)の個別アイテムページ右ペインで確認できる．
 
 ## ズームイン／ズームアウトがしたい ![](https://img.shields.io/badge/Factorio-0.16.51-yellow.svg)
 

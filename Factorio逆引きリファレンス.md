@@ -23,11 +23,17 @@
 
 ## 電子基板を作りたい ![](https://img.shields.io/badge/Factorio-0.16.51-yellow.svg)
 
-TODO!!!!!!!!
+効率的な比率は銅線2：電子基板3．
+組立機を直列に並べると思考停止できる．
+
+![default](https://user-images.githubusercontent.com/10131175/44039860-056c3746-9f55-11e8-89e4-db3a9f76c6d5.png)
 
 ## 発展基板を作りたい ![](https://img.shields.io/badge/Factorio-0.16.51-yellow.svg)
 
-TODO
+効率的な比率は銅線1：発展基板6．
+発展基板だけでなく銅線も組立機2で作成することに注意する．
+
+![default](https://user-images.githubusercontent.com/10131175/44039859-053ee02a-9f55-11e8-9e8c-14e43acd5479.png)
 
 ## 制御基板を作りたい ![](https://img.shields.io/badge/Factorio-0.16.51-yellow.svg)
 
